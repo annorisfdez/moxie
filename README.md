@@ -11,23 +11,23 @@
   </p>
 
   <p>
-    <a href="https://annoris.github.io/moxie/">
-      <img src="https://img.shields.io/badge/🌐%20Live%20Demo-annoris.github.io%2Fmoxie-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Live Demo" />
+    <a href="https://annorisfdez.github.io/moxie/">
+      <img src="https://img.shields.io/badge/🌐%20Live%20Demo-annorisfdez.github.io%2Fmoxie-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Live Demo" />
     </a>
     &nbsp;
-    <a href="https://github.com/annoris/moxie">
-      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annoris%2Fmoxie-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Star this Repo" />
+    <a href="https://github.com/annorisfdez/moxie">
+      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annorisfdez%2Fmoxie-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Star this Repo" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/annoris/moxie/stargazers">
+    <a href="https://github.com/annorisfdez/moxie/stargazers">
       <img src="https://img.shields.io/github/stars/annoris/moxie?style=for-the-badge&color=D9FF66&labelColor=0E0D14" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/annoris/moxie/network/members">
+    <a href="https://github.com/annorisfdez/moxie/network/members">
       <img src="https://img.shields.io/github/forks/annoris/moxie?style=for-the-badge&color=5B2EFF&labelColor=0E0D14" alt="GitHub Forks" />
     </a>
-    <a href="https://github.com/annoris/moxie/issues">
+    <a href="https://github.com/annorisfdez/moxie/issues">
       <img src="https://img.shields.io/github/issues/annoris/moxie?style=for-the-badge&color=FF5E4D&labelColor=0E0D14" alt="GitHub Issues" />
     </a>
     <br />
@@ -53,7 +53,7 @@
   <img src="./moxie/moxie-preview.gif" alt="MOXIE Live Showcase" width="100%" />
   <br />
   <h3>⭐ Star this repo if you love playful GSAP Inertia physics, kinetic typography &amp; bold brand systems!</h3>
-  <sub><em>Explora la experiencia en vivo en <a href="https://annoris.github.io/moxie/">annoris.github.io/moxie</a> y descubre la arquitectura y visuales abiertos en <code>./moxie/</code>.</em></sub>
+  <sub><em>Explora la experiencia en vivo en <a href="https://annorisfdez.github.io/moxie/">annorisfdez.github.io/moxie</a> y descubre la arquitectura y visuales abiertos en <code>./moxie/</code>.</em></sub>
 </div>
 
 ---
@@ -174,12 +174,12 @@ flowchart TB
 
 ## 🔒 Contribute-to-Unlock Full Source Code
 
-This public repository (**[`annoris/moxie`](https://github.com/annoris/moxie)**) lets you **experience the live site ([`annoris.github.io/moxie`](https://annoris.github.io/moxie/)), study the architecture, and inspect all campaign visuals inside [`./moxie/`](./moxie/)**.
+This public repository (**[`annoris/moxie`](https://github.com/annorisfdez/moxie)**) lets you **experience the live site ([`annorisfdez.github.io/moxie`](https://annorisfdez.github.io/moxie/)), study the architecture, and inspect all campaign visuals inside [`./moxie/`](./moxie/)**.
 
 **The complete downloadable source code is not publicly exposed here.** Access to the full Next.js 15 + GSAP Inertia codebase is reserved exclusively for **approved contributors** who add value to the community:
 
-- 🛠️ **Submit a High-Signal Pull Request** in [`annoris/moxie`](https://github.com/annoris/moxie) (architecture diagrams, GSAP Inertia / SVG guides, performance notes, or translations).
-- 🧠 **Open a Detailed Technical or UX Audit Issue** in [`annoris/moxie/issues`](https://github.com/annoris/moxie/issues).
+- 🛠️ **Submit a High-Signal Pull Request** in [`annoris/moxie`](https://github.com/annorisfdez/moxie) (architecture diagrams, GSAP Inertia / SVG guides, performance notes, or translations).
+- 🧠 **Open a Detailed Technical or UX Audit Issue** in [`annoris/moxie/issues`](https://github.com/annorisfdez/moxie/issues).
 - 🤝 **Collaborate or Sponsor** directly via **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**.
 
 👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact step-by-step Contribute-to-Unlock process.**
@@ -191,15 +191,15 @@ This public repository (**[`annoris/moxie`](https://github.com/annoris/moxie)**)
 Love bold agency design, GSAP Inertia physics, and tactile Next.js 15 motion? Share **MOXIE**:
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20checked%20out%20MOXIE%20%E2%80%94%20a%20culture-first%20Next.js%2015%20%2B%20GSAP%20Inertia%20%2B%20Lenis%20agency%20experience%20with%20elastic%20cursor%20bubbles%20%26%20kinetic%20cards%20%F0%9F%94%A5%20Live%20demo%3A&url=https%3A%2F%2Fgithub.com%2Fannoris%2Fmoxie&hashtags=NextJS,GSAP,WebDesign,CreativeCoding,Awwwards">
+  <a href="https://twitter.com/intent/tweet?text=Just%20checked%20out%20MOXIE%20%E2%80%94%20a%20culture-first%20Next.js%2015%20%2B%20GSAP%20Inertia%20%2B%20Lenis%20agency%20experience%20with%20elastic%20cursor%20bubbles%20%26%20kinetic%20cards%20%F0%9F%94%A5%20Live%20demo%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fmoxie&hashtags=NextJS,GSAP,WebDesign,CreativeCoding,Awwwards">
     <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0E0D14?style=for-the-badge&logo=x&logoColor=F7F5F0" alt="Share on X" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fmoxie">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fmoxie">
     <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0E0D14?style=for-the-badge&logo=linkedin&logoColor=D9FF66" alt="Share on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://annoris.github.io/moxie/">
+  <a href="https://annorisfdez.github.io/moxie/">
     <img src="https://img.shields.io/badge/Open-Live%20Demo-5B2EFF?style=for-the-badge&logo=githubpages&logoColor=F7F5F0" alt="Open Live Demo" />
   </a>
 </div>
@@ -219,22 +219,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| **`moxie`** *(You are here)* | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| **`moxie`** *(You are here)* | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
