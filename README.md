@@ -117,7 +117,22 @@ Open `http://localhost:3000` in your browser to inspect and iterate on the exper
 
 ## Key Screenshots
 
-### Hero & 2026 Showreel
+### Live Website Walkthrough
+
+| Desktop Hero (`1440×900`) | Kinetic Typography & Stickers |
+| :---: | :---: |
+| <img src="./moxie/screenshots/01-hero.png" alt="MOXIE Live Hero" width="420" /> | <img src="./moxie/screenshots/02-typography.png" alt="MOXIE Kinetic Typography" width="420" /> |
+
+| Showreel 2026 Section | Interactive Violet Footer |
+| :---: | :---: |
+| <img src="./moxie/screenshots/03-showreel.png" alt="MOXIE Showreel 2026" width="420" /> | <img src="./moxie/screenshots/04-footer.png" alt="MOXIE Interactive Footer" width="420" /> |
+
+<div align="center">
+  <p><strong>Mobile View (<code>390×844</code>)</strong></p>
+  <img src="./moxie/screenshots/05-mobile.png" alt="MOXIE Mobile Hero" width="280" />
+</div>
+
+### Campaign Artwork & Showreel Assets
 
 | Editorial Hero (`moxie/hero-campaign.png`) | Showreel Cover (`moxie/showreel-cover.png`) |
 | :---: | :---: |
