@@ -1,140 +1,80 @@
 <div align="center">
   <img src="./moxie/logo.svg" alt="MOXIE Logo" width="210" />
 
-  <h1>MOXIE — Culture-First Creative Agency Experience</h1>
+  <h1>MOXIE — Experiencia Web Interactiva para Agencia Creativa</h1>
 
   <p>
-    <strong>GSAP Inertia Physics + Kinetic Motion Cards + Elastic Cursor Bubbles + SVG Transition Scribbles + Lenis Smooth Scroll in Next.js 15 &amp; React 19 — We make culture for the new mainstream.</strong>
+    <strong>Sitio web interactivo con física GSAP Inertia, tarjetas kinéticas, burbuja elástica de cursor, transiciones SVG dibujadas a mano y scroll fluido con Lenis a 60 FPS.</strong>
   </p>
   <p>
-    <sub><em>Agencia Creativa de Nueva Generación · Estética Warm Chalk × Royal Violet × Electric Coral × Acid Pistachio · 60 FPS</em></sub>
+    <sub><em>Next.js 15 · React 19 · Estética Warm Chalk × Royal Violet × Electric Coral × Acid Pistachio · 60 FPS</em></sub>
   </p>
 
   <p>
     <a href="https://annorisfdez.github.io/moxie/">
-      <img src="https://img.shields.io/badge/🌐%20Live%20Demo-annorisfdez.github.io%2Fmoxie-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Live Demo" />
+      <img src="https://img.shields.io/badge/🌐%20Demo%20en%20vivo-annorisfdez.github.io%2Fmoxie-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Demo en vivo" />
     </a>
     &nbsp;
     <a href="https://github.com/annorisfdez/moxie">
-      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annorisfdez%2Fmoxie-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Star this Repo" />
+      <img src="https://img.shields.io/badge/Repositorio-annorisfdez%2Fmoxie-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Repositorio GitHub" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/annorisfdez/moxie/stargazers">
-      <img src="https://img.shields.io/github/stars/annoris/moxie?style=for-the-badge&color=D9FF66&labelColor=0E0D14" alt="GitHub Stars" />
-    </a>
-    <a href="https://github.com/annorisfdez/moxie/network/members">
-      <img src="https://img.shields.io/github/forks/annoris/moxie?style=for-the-badge&color=5B2EFF&labelColor=0E0D14" alt="GitHub Forks" />
-    </a>
-    <a href="https://github.com/annorisfdez/moxie/issues">
-      <img src="https://img.shields.io/github/issues/annoris/moxie?style=for-the-badge&color=FF5E4D&labelColor=0E0D14" alt="GitHub Issues" />
-    </a>
-    <br />
     <img src="https://img.shields.io/badge/Next.js-15-0E0D14?style=for-the-badge&logo=nextdotjs&logoColor=F7F5F0" alt="Next.js 15" />
     <img src="https://img.shields.io/badge/React-19-0E0D14?style=for-the-badge&logo=react&logoColor=D9FF66" alt="React 19" />
     <img src="https://img.shields.io/badge/GSAP-Inertia%20Physics-5B2EFF?style=for-the-badge&logo=greensock&logoColor=F7F5F0" alt="GSAP Inertia" />
     <img src="https://img.shields.io/badge/Lenis-Smooth%20Scroll-0F6E56?style=for-the-badge&logoColor=F7F5F0" alt="Lenis" />
-    <img src="https://img.shields.io/badge/Performance-60%20FPS-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="60 FPS" />
-  </p>
-
-  <p>
-    <a href="#-whats-inside-the-engine-curiosity-teasers">Engine Teasers</a> ·
-    <a href="#-explore-the-public-moxie-visual-vault">Visual Vault (<code>moxie/</code>)</a> ·
-    <a href="#-system-architecture">Architecture</a> ·
-    <a href="./ARCHITECTURE.md">Technical Deep-Dive</a> ·
-    <a href="#-contribute-to-unlock-full-source-code">Contribute-to-Unlock</a>
+    <img src="https://img.shields.io/badge/Rendimiento-60%20FPS-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="60 FPS" />
   </p>
 </div>
 
 ---
 
 <div align="center">
-  <img src="./moxie/moxie-preview.gif" alt="MOXIE Live Showcase" width="100%" />
+  <a href="https://annorisfdez.github.io/moxie/">
+    <img src="./moxie/moxie-preview.gif" alt="Vista previa animada de MOXIE" width="100%" />
+  </a>
   <br />
-  <h3>⭐ Star this repo if you love playful GSAP Inertia physics, kinetic typography &amp; bold brand systems!</h3>
-  <sub><em>Explora la experiencia en vivo en <a href="https://annorisfdez.github.io/moxie/">annorisfdez.github.io/moxie</a> y descubre la arquitectura y visuales abiertos en <code>./moxie/</code>.</em></sub>
+  <sub><em>Explora la experiencia en vivo en <a href="https://annorisfdez.github.io/moxie/">annorisfdez.github.io/moxie</a>.</em></sub>
 </div>
 
 ---
 
-## 🔥 What's Inside the Engine (Curiosity Teasers)
+## Qué hace el proyecto
 
-Click any module below to peek inside **MOXIE**'s interactive motion engine — tactile Next.js 15 + GSAP micro-interactions distilled without spoiling the private source:
+**MOXIE** es una página web interactiva para agencia creativa desarrollada con **Next.js 15**, **React 19**, **GSAP Inertia** y **Lenis**. Presenta un portafolio y showreel en movimiento continuo a **60 FPS** con:
 
-<details>
-<summary><strong>🃏 1. GSAP Inertia Physics + Kinetic Motion Cards (Pointer-Velocity Throw &amp; Snapback)</strong></summary>
-
-<br />
-
-Hovering and sweeping across **MOXIE**'s editorial campaign cards and floating stickers captures real pointer velocity (`speedX`, `speedY`) and launches them with **`GSAP InertiaPlugin`** momentum before snapping back with organic spring physics:
-
-```js
-gsap.to(card, {
-  inertia: {
-    x: { velocity: speedX * 20, end: startX },
-    y: { velocity: speedY * 20, end: startY },
-    rotation: { velocity: speedX * 1.5, end: startRotation },
-  },
-});
-```
-
-Every card and floating badge feels physically weighted — never stiff, never robotic.
-
-</details>
-
-<details>
-<summary><strong>🫧 2. Interactive Elastic Cursor Bubble &amp; Hand-Drawn SVG Transition Scribble</strong></summary>
-
-<br />
-
-A `gsap.quickTo`-driven elastic cursor bubble follows pointer movement across interactive surfaces, while a full-screen hand-drawn **SVG Transition Scribble** animates `stroke-width` from `8% → 31%` to paint over the viewport during playful brand transitions:
-
-```js
-const xTo = gsap.quickTo(bubble, 'x', { duration: 0.5, ease: 'power3' });
-const yTo = gsap.quickTo(bubble, 'y', { duration: 0.5, ease: 'power3' });
-gsap.to(bubble, { opacity: 1, scale: 1, rotation: 0, duration: 1.7, ease: 'elastic.out(1, 0.4)' });
-```
-
-</details>
-
-<details>
-<summary><strong>🎨 3. Warm Chalk × Royal Violet × Electric Coral × Acid Pistachio Design System</strong></summary>
-
-<br />
-
-MOXIE breaks away from generic monochrome templates with an unmistakable New York culture-agency palette:
-
-- **Warm Chalk** (`#F7F5F0`) — Editorial paper canvas
-- **Deep Ink** (`#0E0D14`) — High-contrast obsidian surface for Hero, Showreel &amp; Footer
-- **Royal Violet** (`#5B2EFF`) — Signature Showreel &amp; popout interactive anchor
-- **Electric Pistachio** (`#D9FF66`) — High-voltage accent badge &amp; hover state
-- **Electric Coral** (`#FF5E4D`) &amp; **Emerald** (`#0F6E56`) — Playful campaign stickers &amp; accents
-
-</details>
-
-<details>
-<summary><strong>🌀 4. Lenis Smooth Scroll + Adaptive Navbar Contrast Choreography</strong></summary>
-
-<br />
-
-Lenis smooth scrolling synchronizes with a scroll-aware **Navbar** that dynamically flips between `.on-dark` and `.on-light` modes across Hero, Content, Showreel, Service Cards, Double Marquee, and Footer — while radial popout menus expand directly from their icon origin (`transformOrigin`) using measured DOM rects.
-
-</details>
+- **Tarjetas de campaña con física real (`MotionCards`):** responden a la velocidad del cursor con inercia, rotación y retorno elástico orgánico.
+- **Burbuja elástica de cursor:** sigue el puntero con suavidad mediante `gsap.quickTo` sobre las zonas interactivas.
+- **Transiciones SVG dibujadas a mano (`TransitionScribble`):** cortinas gráficas fluidas que acompañan la navegación.
+- **Showreel interactivo y barra adaptable:** navegación que alterna automáticamente entre modo claro y oscuro según la sección visible.
 
 ---
 
-## 🖼️ Explore the Public `moxie/` Visual Vault
+## Qué problema resuelve
 
-All bespoke SVG brand marks and campaign visuals are **openly browsable inside [`./moxie/`](./moxie/)**:
+La mayoría de los sitios de agencias y portafolios se ven planos, estáticos o genéricos y pierden la atención del visitante en pocos segundos. **MOXIE** resuelve esto combinando **identidad visual de alto impacto**, **micro-interacciones físicas a 60 FPS** y **estructura clara**, logrando que los proyectos y campañas se sientan vivos y memorables sin sacrificar fluidez ni legibilidad.
 
-### Hero &amp; 2026 Showreel
+---
 
-| Editorial Hero (`moxie/hero-campaign.png`) | Showreel Cover (`moxie/showreel-cover.png`) |
+## Para quién es
+
+- **Agencias creativas y estudios de diseño/branding** que buscan destacar su portafolio y showreel con una experiencia web fuera de lo común.
+- **Marcas y pequeñas/medianas empresas** que necesitan una presencia digital moderna, rápida y con personalidad propia para captar clientes.
+- **Diseñadores y desarrolladores frontend** interesados en ver una referencia real de animaciones físicas con **GSAP Inertia**, transiciones **SVG** y **Lenis** en **Next.js 15**.
+
+---
+
+## Galería Visual
+
+### Hero & Showreel 2026
+
+| Hero de Campaña (`moxie/hero-campaign.png`) | Portada Showreel (`moxie/showreel-cover.png`) |
 | :---: | :---: |
-| <img src="./moxie/hero-campaign.png" alt="MOXIE Campaign Hero" width="400" /> | <img src="./moxie/showreel-cover.png" alt="MOXIE 2026 Showreel" width="400" /> |
+| <img src="./moxie/hero-campaign.png" alt="MOXIE Hero de Campaña" width="400" /> | <img src="./moxie/showreel-cover.png" alt="MOXIE Showreel 2026" width="400" /> |
 
-### Kinetic Campaign Cards (`MotionCards`)
+### Tarjetas Kinéticas (`MotionCards`)
 
 | Velvet Soda — Sip Loud (`motion1.png`) | Kinetix — Street Pulse (`motion2.png`) | Nova Audio — Sound in Color (`motion3.png`) | Culture Activation NYC (`motion4.png`) |
 | :---: | :---: | :---: | :---: |
@@ -142,70 +82,6 @@ All bespoke SVG brand marks and campaign visuals are **openly browsable inside [
 
 ---
 
-## 🧠 System Architecture
-
-```mermaid
-flowchart TB
-    User["User Pointer &amp; Scroll Input"] --> Lenis["Lenis Smooth Scroll\n(60 FPS Inertia Loop)"]
-    User --> Cursor["Elastic CursorBubble\n+ Pointer Velocity Tracker"]
-
-    subgraph NextApp["Next.js 15 + React 19 App Router"]
-        Nav["Adaptive Navbar\n(.on-dark / .on-light + Origin-Scaled Popouts)"]
-        Hero["Hero Campaign\nFull-Bleed Editorial + Elastic Mute Bubble"]
-        Showreel["Cinematic Showreel\nRoyal Violet / Acid Pistachio Interactive Badge"]
-        Cards["MotionCards\nGSAP InertiaPlugin Cards + Floating Stickers"]
-        Footer["Interactive Footer\nCursor-Velocity Pushed Stickers + Credits Popout"]
-        Scribble["TransitionScribble\nSVG Path Stroke-Width Curtain"]
-    end
-
-    Lenis --> Nav
-    Lenis --> Hero
-    Lenis --> Showreel
-    Lenis --> Cards
-    Lenis --> Footer
-    Cursor --> Cards
-    Cursor --> Footer
-    Cursor --> Scribble
-```
-
-> 📖 Dive deeper into every motion curve, sticker physics formula, and component contract in **[`ARCHITECTURE.md`](./ARCHITECTURE.md)**.
-
----
-
-## 🔒 Contribute-to-Unlock Full Source Code
-
-This public repository (**[`annoris/moxie`](https://github.com/annorisfdez/moxie)**) lets you **experience the live site ([`annorisfdez.github.io/moxie`](https://annorisfdez.github.io/moxie/)), study the architecture, and inspect all campaign visuals inside [`./moxie/`](./moxie/)**.
-
-**The complete downloadable source code is not publicly exposed here.** Access to the full Next.js 15 + GSAP Inertia codebase is reserved exclusively for **approved contributors** who add value to the community:
-
-- 🛠️ **Submit a High-Signal Pull Request** in [`annoris/moxie`](https://github.com/annorisfdez/moxie) (architecture diagrams, GSAP Inertia / SVG guides, performance notes, or translations).
-- 🧠 **Open a Detailed Technical or UX Audit Issue** in [`annoris/moxie/issues`](https://github.com/annorisfdez/moxie/issues).
-- 🤝 **Collaborate or Sponsor** directly via **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**.
-
-👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact step-by-step Contribute-to-Unlock process.**
-
----
-
-## 📣 Share MOXIE
-
-Love bold agency design, GSAP Inertia physics, and tactile Next.js 15 motion? Share **MOXIE**:
-
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20checked%20out%20MOXIE%20%E2%80%94%20a%20culture-first%20Next.js%2015%20%2B%20GSAP%20Inertia%20%2B%20Lenis%20agency%20experience%20with%20elastic%20cursor%20bubbles%20%26%20kinetic%20cards%20%F0%9F%94%A5%20Live%20demo%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fmoxie&hashtags=NextJS,GSAP,WebDesign,CreativeCoding,Awwwards">
-    <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0E0D14?style=for-the-badge&logo=x&logoColor=F7F5F0" alt="Share on X" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fmoxie">
-    <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0E0D14?style=for-the-badge&logo=linkedin&logoColor=D9FF66" alt="Share on LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://annorisfdez.github.io/moxie/">
-    <img src="https://img.shields.io/badge/Open-Live%20Demo-5B2EFF?style=for-the-badge&logo=githubpages&logoColor=F7F5F0" alt="Open Live Demo" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub><strong>MOXIE Agency</strong> · 148 Mercer Street, 10012 New York · <a href="mailto:hello@moxie.agency">hello@moxie.agency</a> · @teammoxie</sub>
+  <strong>MOXIE</strong> · <a href="https://annorisfdez.github.io/moxie/">Demo en vivo</a> · <a href="https://github.com/annorisfdez/moxie">Repositorio en GitHub</a>
 </div>
