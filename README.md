@@ -157,7 +157,6 @@ Open `http://localhost:3000` in your browser to inspect and iterate on the exper
 - **Live Demo:** [https://annorisfdez.github.io/moxie/](https://annorisfdez.github.io/moxie/)
 - **Portfolio:** [https://annorisfdez.github.io/](https://annorisfdez.github.io/)
 - **GitHub:** [https://github.com/annorisfdez](https://github.com/annorisfdez)
-- **LinkedIn:** [https://www.linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/your-linkedin-profile) *(replace with your LinkedIn URL)*
 
 ---
 
